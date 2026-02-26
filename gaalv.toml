@@ -1,0 +1,66 @@
+[metadata]
+name = "gaalv"
+author = "gaalv"
+
+[colors]
+foreground    = "#e0deff"
+background    = "#080a10"
+cursor_bg     = "#8b5cf6"
+cursor_fg     = "#080a10"
+cursor_border = "#8b5cf6"
+selection_fg  = "#e0deff"
+selection_bg  = "#8b5cf630"
+scrollbar_thumb = "#2e3055"
+split           = "#1e2038"
+compose_cursor  = "#fbbf24"
+
+# ANSI 0-7
+ansi = [
+  "#1e2038", # black
+  "#f87171", # red
+  "#34d399", # green
+  "#fbbf24", # yellow
+  "#6366f1", # blue
+  "#8b5cf6", # magenta (violet)
+  "#22d3ee", # cyan
+  "#e0deff", # white
+]
+
+# Bright ANSI 8-15
+brights = [
+  "#6b6d8a", # bright black
+  "#fca5a5", # bright red
+  "#6ee7b7", # bright green
+  "#fde68a", # bright yellow
+  "#a5b4fc", # bright blue
+  "#c4b5fd", # bright magenta
+  "#67e8f9", # bright cyan
+  "#f0efff", # bright white
+]
+
+[colors.tab_bar]
+background = "#080a10"
+
+[colors.tab_bar.active_tab]
+bg_color  = "#080a10"
+fg_color  = "#e0deff"
+intensity = "Bold"
+underline = "None"
+italic    = false
+strikethrough = false
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#08090e"
+fg_color = "#2e3055"
+
+[colors.tab_bar.inactive_tab_hover]
+bg_color = "#0e1020"
+fg_color = "#9090b0"
+
+[colors.tab_bar.new_tab]
+bg_color = "#080a10"
+fg_color = "#2e3055"
+
+[colors.tab_bar.new_tab_hover]
+bg_color = "#0e1020"
+fg_color = "#8b5cf6"
